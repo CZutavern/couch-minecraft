@@ -1,0 +1,33 @@
+# Couch Minecraft
+
+Join the home couch Minecraft game (Minecraft Java 26.3) from a Windows laptop. One download, one double-click.
+Everything is installed inside this folder: no admin rights, no Java, no Python, no Microsoft account needed.
+
+## Set up (once)
+1. Click the green **Code** button, then **Download ZIP**, and unzip it somewhere (for example `C:\CouchMinecraft`, not Program Files).
+2. Double-click **`Install.cmd`**. It downloads about 500 MB (Minecraft, Java and the mods), asks for a player name,
+   and puts a **Join Couch Minecraft** shortcut on your desktop. This takes a few minutes the first time.
+
+## Play
+1. Someone starts **Minecraft on the TV** first (the server only runs while the TV game is running).
+2. Double-click **Join Couch Minecraft** on your desktop. It joins automatically.
+
+You must be on the home Wi-Fi (turn any VPN off). Every player needs a different name; yours is saved in `name.txt`.
+
+## What it installs
+- Minecraft Java **26.3** with the **Fabric** loader, downloaded by [PortableMC](https://github.com/mindstorm38/portablemc) from Mojang and Fabric.
+- Performance mods: **Sodium, Lithium, FerriteCore, ImmediatelyFast, Entity Culling** (+ Fabric API), downloaded from Modrinth and
+  checked against the hashes in `mods.lock.json`.
+- A private copy of Python (needed by the launcher), checked against a pinned hash.
+- This repository contains only scripts and a download list. No Minecraft files or mods are stored here.
+
+## Offline names
+The home server runs in offline mode, so no Microsoft account is needed and any unused name works. This only works for the home server.
+Minecraft is a trademark of Mojang AB. This project is not affiliated with Mojang or Microsoft.
+
+## Troubleshooting
+- **"The server isn't running yet"**: start Minecraft on the TV first, wait until it has loaded, then try again.
+- **Can't connect though the TV game is running**: check you're on the home Wi-Fi and any VPN is off.
+- **Windows asks about the firewall**: allow it on private networks.
+- **Install failed**: check your internet connection and run `Install.cmd` again; it keeps what it already downloaded.
+- To change the server address, edit `server.txt`.

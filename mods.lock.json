@@ -1,0 +1,64 @@
+{
+  "minecraft": "26.3",
+  "loader": "fabric",
+  "python": {
+    "url": "https://www.python.org/ftp/python/3.12.8/python-3.12.8-embed-amd64.zip",
+    "sha256": "8d3f33be9eb810f23c102f08475af2854e50484b8e4e06275e937be61ce3d2fb"
+  },
+  "portablemc": {
+    "version": "5.0.6",
+    "file": "portablemc-5.0.6-cp39-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/e2/e1/6131064b6990b554f670cd0736d0a6ab89e097b12a9c143c9314de2e75c7/portablemc-5.0.6-cp39-abi3-win_amd64.whl",
+    "sha256": "e0c680663228fe3c1ab9c51f40bbd15117410dc58c069370579a67df58530630"
+  },
+  "mods": [
+    {
+      "name": "fabric-api",
+      "version": "0.169.0+26.3",
+      "file": "fabric-api-0.169.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar",
+      "sha512": "de3cf06d71059aeaf57f8e24ef32ca32316ef0d97b499998797807c30d87509868dad221d752658d50f0a4940342cd4dbe11ded3aa7a04b8c9c3c2c2c86b6772",
+      "size": 1830910
+    },
+    {
+      "name": "sodium",
+      "version": "mc26.3-0.9.4-fabric",
+      "file": "sodium-fabric-0.9.4+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar",
+      "sha512": "d606baea4b347afd1b210e0d27a465946e0ca0a78af61dd25b620c54637e68bdb5bd2075ad9d58b14f859e7ed837babffd746ee3b51fe4e02c00aa09650d0c3b",
+      "size": 1918734
+    },
+    {
+      "name": "lithium",
+      "version": "mc26.3-0.26.6-fabric",
+      "file": "lithium-fabric-0.26.6+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar",
+      "sha512": "4c607a6088867b424d3b1ada329dc073090c617f85ca4eb8311bf415e57a499d4c0b02d6fbe3a54cadbe57b36cca6e16871371982dc4316bf37075fa95558403",
+      "size": 924614
+    },
+    {
+      "name": "ferrite-core",
+      "version": "9.0.0-fabric",
+      "file": "ferritecore-9.0.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+      "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+      "size": 72677
+    },
+    {
+      "name": "immediatelyfast",
+      "version": "1.17.1+26.3-fabric",
+      "file": "ImmediatelyFast-Fabric-1.17.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/3MP9UR23/ImmediatelyFast-Fabric-1.17.1%2B26.3.jar",
+      "sha512": "8e139589fd995bce3d485a34d92a07243964212f7ed2e4fc2f6de5b9a74d0f59b03252e7ce40c64e006cf3e21bed5de27b830d33ef048b286e041f6178ad8428",
+      "size": 99586
+    },
+    {
+      "name": "entityculling",
+      "version": "1.12.3",
+      "file": "entityculling-fabric-1.12.3-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/GhNW7PQ9/entityculling-fabric-1.12.3-mc26.3.jar",
+      "sha512": "a24630490778a954c48965e5ded3fe9f095389cd5617b839bb95365cd6fdb2b0cf371df693cd9f71d1e9027fefcbd6161f748d959981ebdd4e6b66b3eeeb41e4",
+      "size": 1525400
+    }
+  ]
+}
