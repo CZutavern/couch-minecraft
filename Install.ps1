@@ -48,8 +48,8 @@ if (-not (Test-Path (Join-Path $lib 'portablemc'))) {
     Unzip $w $lib
 }
 
-# 3. Performance mods (checked against known hashes)
-Step 'Downloading performance mods (Sodium, Lithium, FerriteCore, ImmediatelyFast, Entity Culling)'
+# 3. Mods (checked against known hashes)
+Step 'Downloading mods (speed mods, minimap, Jade, AppleSkin)'
 $mods = Join-Path $root 'game\mods'
 New-Item -ItemType Directory -Force -Path $mods | Out-Null
 foreach ($m in $lock.mods) {

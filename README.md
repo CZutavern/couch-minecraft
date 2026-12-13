@@ -33,7 +33,7 @@ The server only runs while Minecraft is started from the TV, and it only lets in
 
 ## What it installs
 - Minecraft Java **26.3** with the **Fabric** loader, downloaded by [PortableMC](https://github.com/mindstorm38/portablemc) from Mojang and Fabric.
-- Performance mods: **Sodium, Lithium, FerriteCore, ImmediatelyFast, Entity Culling** (+ Fabric API), downloaded from Modrinth and
+- Mods: **Sodium, Lithium, FerriteCore, ImmediatelyFast, Entity Culling** (speed), **Xaero's Minimap + World Map, Jade, AppleSkin** (map and info), plus Fabric API, downloaded from Modrinth and
   checked against the hashes in `mods.lock.json`.
 - A private copy of Python (needed by the launcher), checked against a pinned hash.
 - This repository contains only scripts and a download list. No Minecraft files or mods are stored here.
