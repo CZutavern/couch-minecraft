@@ -2,3 +2,6 @@
 *.ps1 text eol=crlf
 *.txt text eol=crlf
 *.md text
+*.command text eol=lf
+*.sh text eol=lf
+mac.lock.json text eol=lf
