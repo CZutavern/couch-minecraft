@@ -6,11 +6,11 @@ Everything is installed inside this folder: no admin rights, no Java, no Python,
 ## Set up (once)
 1. Click the green **Code** button, then **Download ZIP**, and unzip it somewhere (for example `C:\CouchMinecraft`, not Program Files).
 2. Double-click **`Install.cmd`**. It downloads about 500 MB (Minecraft, Java and the mods), asks for a player name,
-   and puts a **Join Couch Minecraft** shortcut on your desktop. This takes a few minutes the first time.
+   and puts two shortcuts on your desktop: **Play Minecraft at home** and **Play Minecraft away from home**. This takes a few minutes the first time.
 
 ## Play
 1. Someone starts **Minecraft on the TV** first (the server only runs while the TV game is running).
-2. Double-click **Join Couch Minecraft** on your desktop. It joins automatically.
+2. Double-click **Play Minecraft at home** on your desktop. It joins automatically.
 
 On the home Wi-Fi, turn any VPN off. Every player needs a different name; yours is saved in `name.txt`.
 
@@ -18,8 +18,8 @@ On the home Wi-Fi, turn any VPN off. Every player needs a different name; yours 
 The Mac version works the same way and needs no admin password. In Terminal (or after downloading the ZIP):
 1. Unzip the repo, open the folder, and double-click **`Install-Mac.command`** (if macOS blocks it, right-click it, choose Open, then Open again).
    It downloads a private Python and Minecraft (about 800 MB) into the same folder.
-2. Start Minecraft on the TV, then double-click **`Join Couch Minecraft (Mac).command`**.
-   Away from home, use **`Join Couch Minecraft from anywhere (Mac).command`** (needs Tailscale, see above).
+2. Start Minecraft on the TV, then double-click **Play Minecraft at home** on your Desktop (the installer puts it there).
+   Away from home, use **Play Minecraft away from home** (needs Tailscale, see above).
 Works on Apple silicon and Intel Macs.
 
 ## Play from anywhere (Tailscale)
@@ -27,7 +27,7 @@ The server is never opened to the internet. Away from home, you connect through 
 1. Install Tailscale on your PC (the launcher offers to do it with winget) and sign in with any Google, Microsoft or Apple account.
 2. Colton shares the server computer with you from his Tailscale admin page. Open his invite link once and accept it.
 3. Colton sends you the server address (looks like `name.tailXXXX.ts.net:25566`).
-4. Double-click **Join Couch Minecraft (from anywhere)**. The first time it asks for the address and saves it in `remote.txt`.
+4. Double-click **Play Minecraft away from home**. The first time it asks for the address and saves it in `remote.txt`.
 
 The server only runs while Minecraft is started from the TV, and it only lets in names Colton has whitelisted.
 

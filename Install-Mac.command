@@ -80,5 +80,17 @@ elif [ ! -f name.txt ]; then
 fi
 chmod +x "$ROOT"/*.command "$ROOT"/play-mac.sh 2>/dev/null || true
 rm -rf "$TMP"
-printf '\nAll done. Double-click "Join Couch Minecraft (Mac).command" to play.\n'
+
+step "Desktop launchers (with icons)"
+make_launcher() {  # <desktop name> <mode> <icon png>
+  local f="$HOME/Desktop/$1.command"
+  printf '#!/bin/bash\nexec "%s/play-mac.sh" %s\n' "$ROOT" "$2" > "$f" 2>/dev/null && chmod +x "$f" || { echo "   (could not write to the Desktop; use the .command files in this folder instead)"; return 0; }
+  if [ -f "$ROOT/icons/$3" ]; then
+    /usr/bin/osascript -l JavaScript -e "ObjC.import('AppKit'); var img=\$.NSImage.alloc.initWithContentsOfFile('$ROOT/icons/$3'); \$.NSWorkspace.sharedWorkspace.setIconForFileOptions(img, '$f', 0); \$.NSFileManager.defaultManager.setAttributesOfItemAtPathError(\$({NSFileExtensionHidden: true}), '$f', \$());" >/dev/null 2>&1 || true
+  fi
+  echo "   $f"
+}
+make_launcher "Play Minecraft at home" home couch-home.png
+make_launcher "Play Minecraft away from home" remote couch-anywhere.png
+printf '\nAll done. Double-click "Play Minecraft at home" on your Desktop to play.\n'
 printf '(Start Minecraft on the TV first - the server only runs while the TV game is running.)\n'

@@ -73,25 +73,23 @@ elseif (-not (Test-Path $nameFile)) {
 }
 if (-not $NoShortcut) {
     $d = [Environment]::GetFolderPath('Desktop')
-    $s = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path $d 'Join Couch Minecraft.lnk'))
-    $s.TargetPath = Join-Path $root 'Join Couch Minecraft.cmd'
-    $s.WorkingDirectory = $root
-    $s.IconLocation = "$env:SystemRoot\System32\shell32.dll,13"
-    $s.Description = 'Join the couch Minecraft game'
-    $s.Save()
-    Write-Host "Shortcut created: $($s.FullName)"
-    $s2 = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path $d 'Join Couch Minecraft (from anywhere).lnk'))
-    $s2.TargetPath = Join-Path $root 'Join Couch Minecraft (from anywhere).cmd'
-    $s2.WorkingDirectory = $root
-    $s2.IconLocation = "$env:SystemRoot\System32\shell32.dll,14"
-    $s2.Description = 'Join the couch Minecraft game from outside the home network (needs Tailscale)'
-    $s2.Save()
-    Write-Host "Shortcut created: $($s2.FullName)"
+    function New-Shortcut($file, $target, $icon, $fallbackIcon, $desc) {
+        $s = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path $d $file))
+        $s.TargetPath = Join-Path $root $target
+        $s.WorkingDirectory = $root
+        $ico = Join-Path $root "icons\$icon"
+        $s.IconLocation = if (Test-Path $ico) { $ico } else { "$env:SystemRoot\System32\shell32.dll,$fallbackIcon" }
+        $s.Description = $desc
+        $s.Save()
+        Write-Host "Shortcut created: $($s.FullName)"
+    }
+    New-Shortcut 'Play Minecraft at home.lnk' 'Join Couch Minecraft.cmd' 'couch-home.ico' 13 'Join the couch Minecraft game from the home Wi-Fi'
+    New-Shortcut 'Play Minecraft away from home.lnk' 'Join Couch Minecraft (from anywhere).cmd' 'couch-anywhere.ico' 14 'Join the couch Minecraft game from anywhere (needs Tailscale)'
 }
 Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue
 
 Write-Host ''
-Write-Host 'All done. Double-click "Join Couch Minecraft" on your desktop to play.' -ForegroundColor Green
+Write-Host 'All done. Double-click "Play Minecraft at home" on your desktop to play.' -ForegroundColor Green
 Write-Host '(Start Minecraft on the TV first - the server only runs while the TV game is running.)'
-Write-Host 'Not on the home Wi-Fi? Use "Join Couch Minecraft (from anywhere)" - see the README for the one-time Tailscale setup.'
+Write-Host 'Not on the home Wi-Fi? Use "Play Minecraft away from home" - see the README for the one-time Tailscale setup.'
 if (-not $NoPause) { Read-Host 'Press Enter to close' }
