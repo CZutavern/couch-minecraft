@@ -12,7 +12,16 @@ Everything is installed inside this folder: no admin rights, no Java, no Python,
 1. Someone starts **Minecraft on the TV** first (the server only runs while the TV game is running).
 2. Double-click **Join Couch Minecraft** on your desktop. It joins automatically.
 
-You must be on the home Wi-Fi (turn any VPN off). Every player needs a different name; yours is saved in `name.txt`.
+On the home Wi-Fi, turn any VPN off. Every player needs a different name; yours is saved in `name.txt`.
+
+## Play from anywhere (Tailscale)
+The server is never opened to the internet. Away from home, you connect through [Tailscale](https://tailscale.com), a free private network:
+1. Install Tailscale on your PC (the launcher offers to do it with winget) and sign in with any Google, Microsoft or Apple account.
+2. Colton shares the server computer with you from his Tailscale admin page. Open his invite link once and accept it.
+3. Colton sends you the server address (looks like `name.tailXXXX.ts.net:25566`).
+4. Double-click **Join Couch Minecraft (from anywhere)**. The first time it asks for the address and saves it in `remote.txt`.
+
+The server only runs while Minecraft is started from the TV, and it only lets in names Colton has whitelisted.
 
 ## What it installs
 - Minecraft Java **26.3** with the **Fabric** loader, downloaded by [PortableMC](https://github.com/mindstorm38/portablemc) from Mojang and Fabric.
@@ -27,7 +36,8 @@ Minecraft is a trademark of Mojang AB. This project is not affiliated with Mojan
 
 ## Troubleshooting
 - **"The server isn't running yet"**: start Minecraft on the TV first, wait until it has loaded, then try again.
-- **Can't connect though the TV game is running**: check you're on the home Wi-Fi and any VPN is off.
+- **Can't connect though the TV game is running**: at home, check you're on the home Wi-Fi and any VPN is off. Away from home, use the **from anywhere** shortcut and check Tailscale says Connected and you accepted the invite.
+- **Kicked with "not whitelisted"**: ask Colton to add your name.
 - **Windows asks about the firewall**: allow it on private networks.
 - **Install failed**: check your internet connection and run `Install.cmd` again; it keeps what it already downloaded.
 - To change the server address, edit `server.txt`.

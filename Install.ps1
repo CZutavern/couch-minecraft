@@ -80,10 +80,18 @@ if (-not $NoShortcut) {
     $s.Description = 'Join the couch Minecraft game'
     $s.Save()
     Write-Host "Shortcut created: $($s.FullName)"
+    $s2 = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path $d 'Join Couch Minecraft (from anywhere).lnk'))
+    $s2.TargetPath = Join-Path $root 'Join Couch Minecraft (from anywhere).cmd'
+    $s2.WorkingDirectory = $root
+    $s2.IconLocation = "$env:SystemRoot\System32\shell32.dll,14"
+    $s2.Description = 'Join the couch Minecraft game from outside the home network (needs Tailscale)'
+    $s2.Save()
+    Write-Host "Shortcut created: $($s2.FullName)"
 }
 Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue
 
 Write-Host ''
 Write-Host 'All done. Double-click "Join Couch Minecraft" on your desktop to play.' -ForegroundColor Green
 Write-Host '(Start Minecraft on the TV first - the server only runs while the TV game is running.)'
+Write-Host 'Not on the home Wi-Fi? Use "Join Couch Minecraft (from anywhere)" - see the README for the one-time Tailscale setup.'
 if (-not $NoPause) { Read-Host 'Press Enter to close' }
