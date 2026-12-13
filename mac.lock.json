@@ -1,0 +1,24 @@
+{
+  "python": {
+    "arm64": {
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.12.16%2B20261211-aarch64-apple-darwin-install_only.tar.gz",
+      "sha256": "d23c2f686408b109ed02e3ad3aa23cbd7dcc2da2cc98b52a7992f1b368a74d97"
+    },
+    "x86_64": {
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261211/cpython-3.12.16%2B20261211-x86_64-apple-darwin-install_only.tar.gz",
+      "sha256": "d642d077d284f2cb95c9ddef23f186257f3383ea6a8d249c54cb4129f6f0a88e"
+    }
+  },
+  "portablemc": {
+    "arm64": {
+      "file": "portablemc-5.0.6-cp39-abi3-macosx_11_0_arm64.whl",
+      "url": "https://files.pythonhosted.org/packages/cc/a7/cf3efcb94e9892a7b0a84b4ffd4f01de3bfa472a12dec7f17aa79dfdd0ac/portablemc-5.0.6-cp39-abi3-macosx_11_0_arm64.whl",
+      "sha256": "d820e39f378e91a6d51b4c6b5a0b9e1800471021f395ea6c82021dcbc04ce716"
+    },
+    "x86_64": {
+      "file": "portablemc-5.0.6-cp39-abi3-macosx_10_12_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/da/1f/9576ff4a2137a6b15cc90f01c6ce9aa74dba483cd09bed49c9814d64f5d2/portablemc-5.0.6-cp39-abi3-macosx_10_12_x86_64.whl",
+      "sha256": "07bdba4d83329e59b7f31f9db58721051185ee14ddfdcbb1e9c8754048bb7599"
+    }
+  }
+}

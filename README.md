@@ -14,6 +14,14 @@ Everything is installed inside this folder: no admin rights, no Java, no Python,
 
 On the home Wi-Fi, turn any VPN off. Every player needs a different name; yours is saved in `name.txt`.
 
+## Mac
+The Mac version works the same way and needs no admin password. In Terminal (or after downloading the ZIP):
+1. Unzip the repo, open the folder, and double-click **`Install-Mac.command`** (if macOS blocks it, right-click it, choose Open, then Open again).
+   It downloads a private Python and Minecraft (about 800 MB) into the same folder.
+2. Start Minecraft on the TV, then double-click **`Join Couch Minecraft (Mac).command`**.
+   Away from home, use **`Join Couch Minecraft from anywhere (Mac).command`** (needs Tailscale, see above).
+Works on Apple silicon and Intel Macs.
+
 ## Play from anywhere (Tailscale)
 The server is never opened to the internet. Away from home, you connect through [Tailscale](https://tailscale.com), a free private network:
 1. Install Tailscale on your PC (the launcher offers to do it with winget) and sign in with any Google, Microsoft or Apple account.
